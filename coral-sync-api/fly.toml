@@ -23,7 +23,7 @@ primary_region = "iad"
 
 [env]
   PORT = "8000"
-  WEB_APP_ORIGIN = "https://app.coralsync.quest"
+  WEB_APP_ORIGIN = "https://coral-sync.vercel.app"
   CORAL_BINARY = "/usr/local/bin/coral"
 
 [processes]
