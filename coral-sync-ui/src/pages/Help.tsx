@@ -13,7 +13,7 @@ import {
 
 const DIRECTORY = [
   { label: "Docs", value: "coralsync.quest/docs", href: "https://coralsync.quest/docs" },
-  { label: "Support", value: "support@coralsync.quest", href: "mailto:support@coralsync.quest" },
+  { label: "Support", value: "reach2ayushgupta@gmail.com", href: "mailto:reach2ayushgupta@gmail.com" },
   { label: "Community Slack", value: "coralsync.quest/slack", href: "https://coralsync.quest/slack" },
   { label: "Status page", value: "status.coralsync.quest", href: "https://status.coralsync.quest" },
 ];
@@ -143,11 +143,11 @@ export default function Help() {
           For anything urgent - billing emergencies, prod incidents, demo-day
           support - email{" "}
           <a
-            href="mailto:hello@coralsync.quest"
+            href="mailto:reach2ayushgupta@gmail.com"
             className="underline"
             style={{ color: "var(--color-ink-strong)" }}
           >
-            hello@coralsync.quest
+            reach2ayushgupta@gmail.com
           </a>
           . We respond within an hour. Real emails, not autoresponders.
         </p>

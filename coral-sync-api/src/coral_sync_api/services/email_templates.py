@@ -416,7 +416,7 @@ def render_welcome_email(
     first_name: str | None,
     email: str,
     demo_url: str,
-    founder_email: str = "akash@ayush-gupta.com",
+    founder_email: str = "reach2ayushgupta@gmail.com",
 ) -> tuple[str, str]:
     """The MVP welcome email - fired on `user.created` from Clerk.
 
@@ -512,7 +512,7 @@ def render_welcome_email(
         ),
 
         _founder_signoff(
-            name="Akash",
+            name="Ayush",
             role="Founder, coralSync",
             email=founder_email,
         ),

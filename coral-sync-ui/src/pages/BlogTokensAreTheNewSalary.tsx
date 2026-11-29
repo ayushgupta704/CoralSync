@@ -306,7 +306,7 @@ export default function BlogTokensAreTheNewSalary() {
               letterSpacing: "0.06em",
             }}
           >
-            <span>By Hitakshi</span>
+            <span>By Ayush Gupta</span>
             <span style={{ opacity: 0.4 }}>·</span>
             <span>June 4, 2026</span>
             <span style={{ opacity: 0.4 }}>·</span>
@@ -591,7 +591,7 @@ export default function BlogTokensAreTheNewSalary() {
           <Para>
             The code is open at{" "}
             <a
-              href="https://github.com/hitakshiA/coralSync"
+              href="https://github.com/ayushgupta704/CoralSync"
               target="_blank"
               rel="noreferrer"
               style={{
@@ -600,7 +600,7 @@ export default function BlogTokensAreTheNewSalary() {
                 textUnderlineOffset: 3,
               }}
             >
-              github.com/hitakshiA/coralSync
+              github.com/ayushgupta704/CoralSync
             </a>
             . The deployed product is{" "}
             <Link
@@ -813,7 +813,7 @@ export default function BlogTokensAreTheNewSalary() {
             </Link>
             . The code is at{" "}
             <a
-              href="https://github.com/hitakshiA/coralSync"
+              href="https://github.com/ayushgupta704/CoralSync"
               target="_blank"
               rel="noreferrer"
               style={{
@@ -822,7 +822,7 @@ export default function BlogTokensAreTheNewSalary() {
                 textUnderlineOffset: 3,
               }}
             >
-              github.com/hitakshiA/coralSync
+              github.com/ayushgupta704/CoralSync
             </a>
             . The dispute coralSync was built to handle is one of a hundred
             problems shaped like this. Pick yours. Use Coral. Earn the
@@ -843,11 +843,11 @@ export default function BlogTokensAreTheNewSalary() {
               letterSpacing: "-0.002em",
             }}
           >
-            Hitakshi builds coralSync, an AI-native operations layer for
+            Ayush Gupta builds coralSync, an AI-native operations layer for
             revenue disputes. Coral is at github.com/withcoral/coral.
             If you read this far and want to argue,{" "}
             <a
-              href="mailto:hitakshi220@gmail.com"
+              href="mailto:reach2ayushgupta@gmail.com"
               style={{
                 color: "#C97B2A",
                 textDecoration: "underline",
@@ -855,7 +855,7 @@ export default function BlogTokensAreTheNewSalary() {
                 fontStyle: "normal",
               }}
             >
-              hitakshi220@gmail.com
+              reach2ayushgupta@gmail.com
             </a>
             .
           </div>

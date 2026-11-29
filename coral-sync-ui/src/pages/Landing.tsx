@@ -42,11 +42,8 @@ import {
 import { BILLING_OPS_STACK, getSource } from "@/lib/sources";
 import gsap from "gsap";
 
-const HERO_VIDEO =
-  "https://d8j0ntlcm91z4.cloudfront.net/user_38xzZboKViGWJOttwIXH07lWA1P/hf_20260307_083826_e938b29f-a43a-41ec-a153-3d4730578ab8.mp4";
-
-const FOOTER_VIDEO =
-  "https://d8j0ntlcm91z4.cloudfront.net/user_38xzZboKViGWJOttwIXH07lWA1P/hf_20260330_145725_08886141-ed95-4a8e-8d6d-b75eaadce638.mp4";
+const HERO_BG = "/bg/hero-coral.jpg";
+const FOOTER_BG = "/bg/footer-coral.jpg";
 
 export default function Landing() {
   // Marketing page is composed around dark - every gradient, every hairline,
@@ -228,14 +225,12 @@ function Section1Hero() {
         style={{ marginLeft: "calc(-50vw + 50%)" }}
       >
         <div className="relative w-full overflow-hidden" style={{ aspectRatio: "16 / 9" }}>
-          {/* Background video - fills the 16/9 frame */}
-          <video
-            src={HERO_VIDEO}
-            autoPlay
-            muted
-            loop
-            playsInline
-            className="absolute inset-0 w-full h-full object-cover"
+          {/* Background image - fills the 16/9 frame */}
+          <img
+            src={HERO_BG}
+            alt=""
+            aria-hidden="true"
+            className="absolute inset-0 w-full h-full object-cover pointer-events-none select-none"
           />
 
           {/* The animated workflow showcase - replaces the old (outdated)
@@ -382,62 +377,6 @@ const WHITE_ICON_OVERRIDE: Record<string, true> = {
 /* ─── HLS video helper ────────────────────────────────────────────────────
    Chrome/Firefox can't play m3u8 natively - load hls.js dynamically.
    Safari has native HLS support, so we skip the polyfill there.
-   ─────────────────────────────────────────────────────────────────────── */
-function HlsVideo({
-  src,
-  className,
-  style,
-}: {
-  src: string;
-  className?: string;
-  style?: React.CSSProperties;
-}) {
-  const videoRef = useRef<HTMLVideoElement | null>(null);
-
-  useEffect(() => {
-    const video = videoRef.current;
-    if (!video) return;
-    // Safari + iOS - native HLS
-    if (video.canPlayType("application/vnd.apple.mpegurl")) {
-      video.src = src;
-      return;
-    }
-    let destroyed = false;
-    let hls: { destroy: () => void } | null = null;
-    import("hls.js").then(({ default: Hls }) => {
-      if (destroyed) return;
-      if (Hls.isSupported()) {
-        const instance = new Hls({ enableWorker: true });
-        instance.loadSource(src);
-        instance.attachMedia(video);
-        hls = instance;
-      } else {
-        video.src = src;
-      }
-    });
-    return () => {
-      destroyed = true;
-      if (hls) hls.destroy();
-    };
-  }, [src]);
-
-  return (
-    <video
-      ref={videoRef}
-      className={className}
-      style={style}
-      autoPlay
-      loop
-      muted
-      playsInline
-      preload="auto"
-    />
-  );
-}
-
-const STACK_VIDEO =
-  "https://stream.mux.com/tLkHO1qZoaaQOUeVWo8hEBeGQfySP02EPS02BmnNFyXys.m3u8";
-
 function StackStrip() {
   // Duplicate the list so the marquee loop is seamless at translateX(-50%).
   // We use per-item padding (no gap on parent) so -50% lands EXACTLY at the
@@ -525,12 +464,14 @@ function StackStrip() {
           boxShadow: "0 40px 100px -20px rgba(0, 0, 0, 0.6)",
         }}
       >
-        {/* Background video - HLS stream */}
+        {/* Background image */}
         <div className="absolute inset-0 pointer-events-none overflow-hidden select-none" style={{ zIndex: 0 }}>
-          <HlsVideo
-            src={STACK_VIDEO}
+          <img
+            src={HERO_BG}
+            alt=""
+            aria-hidden="true"
             className="w-full h-full object-cover"
-            style={{ transform: "scale(1.05)", transition: "transform 1s" }}
+            style={{ transform: "scale(1.08) rotate(180deg)", opacity: 0.75 }}
           />
           {/* Soft dark vignette so text stays legible */}
           <div
@@ -2208,17 +2149,13 @@ function Footer() {
             border: "1px solid rgba(255,255,255,0.06)",
           }}
         >
-          <video
-            autoPlay
-            muted
-            loop
-            playsInline
-            preload="auto"
-            className="absolute inset-0 w-full h-full object-cover pointer-events-none"
-            style={{ zIndex: 0, opacity: 0.85, objectPosition: "75% center" }}
-          >
-            <source src={FOOTER_VIDEO} type="video/mp4" />
-          </video>
+          <img
+            src={FOOTER_BG}
+            alt=""
+            aria-hidden="true"
+            className="absolute inset-0 w-full h-full object-cover pointer-events-none select-none"
+            style={{ zIndex: 0, opacity: 0.9, objectPosition: "75% center" }}
+          />
           {/* subtle dark vignette so foreground stays readable */}
           <div
             className="absolute inset-0 pointer-events-none"
@@ -2259,13 +2196,13 @@ function Footer() {
                 fontFamily: "Geist, sans-serif",
               }}
             >
-              Dispute &amp; refund ops for B2B SaaS,
+              AI-powered dispute &amp; refund ops,
               <br />
               <span
                 className="display-italic"
                 style={{ color: "rgba(255,255,255,0.65)", fontSize: 22 }}
               >
-                calm and accountable.
+                built for B2B SaaS teams.
               </span>
             </p>
           </div>
@@ -2288,18 +2225,13 @@ function Footer() {
             <div className="flex items-center" style={{ gap: 7 }}>
               {[
                 {
-                  name: "X",
-                  href: "https://x.com/hitakshi_exe",
-                  path: "M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z",
-                },
-                {
                   name: "LinkedIn",
-                  href: "https://www.linkedin.com/in/hitakshiaroraa/",
+                  href: "https://linkedin.com/in/ayush-gupta-85a7262bb",
                   path: "M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433a2.062 2.062 0 01-2.063-2.065 2.063 2.063 0 112.063 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z",
                 },
                 {
                   name: "GitHub",
-                  href: "https://github.com/hitakshiA",
+                  href: "https://github.com/ayushgupta704",
                   path: "M12 .297c-6.63 0-12 5.373-12 12 0 5.303 3.438 9.8 8.205 11.385.6.113.82-.258.82-.577 0-.285-.01-1.04-.015-2.04-3.338.724-4.042-1.61-4.042-1.61C4.422 18.07 3.633 17.7 3.633 17.7c-1.087-.744.084-.729.084-.729 1.205.084 1.838 1.236 1.838 1.236 1.07 1.835 2.809 1.305 3.495.998.108-.776.417-1.305.76-1.605-2.665-.3-5.466-1.332-5.466-5.93 0-1.31.465-2.38 1.235-3.22-.135-.303-.54-1.523.105-3.176 0 0 1.005-.322 3.3 1.23.96-.267 1.98-.399 3-.405 1.02.006 2.04.138 3 .405 2.28-1.552 3.285-1.23 3.285-1.23.645 1.653.24 2.873.12 3.176.765.84 1.23 1.91 1.23 3.22 0 4.61-2.805 5.625-5.475 5.92.42.36.81 1.096.81 2.22 0 1.606-.015 2.896-.015 3.286 0 .315.21.69.825.57C20.565 22.092 24 17.592 24 12.297c0-6.627-5.373-12-12-12",
                 },
               ].map((s) => (

@@ -132,7 +132,7 @@ SCENARIOS = {
         # so _synthesize_actions can extract it via the ch_* regex and draft
         # a stripe_refund action against the right charge.
         "trigger_text": (
-            "Customer email from Maya Patel <hitakshi220@gmail.com> to support@coralsync.quest:\n\n"
+            "Customer email from Maya Patel <reach2ayushgupta@gmail.com> to support@coralsync.quest:\n\n"
             "Subject: Charged twice for Caldera Pro - please refund\n\n"
             "Hi, I was charged $89 twice on 2026-05-22 for my Caldera Pro subscription. "
             "Please refund the duplicate. Thanks, Maya\n\n"
@@ -143,7 +143,7 @@ SCENARIOS = {
         ),
         "trigger_payload": {
             "message_id": f"<demo-maya-{uuid.uuid4()}@gmail.com>",
-            "from_addr": "hitakshi220@gmail.com",
+            "from_addr": "reach2ayushgupta@gmail.com",
             "from_name": "Maya Patel",
             "subject": "Charged twice for Caldera Pro - please refund",
             "duplicate_charge_id": "ch_3Tc2dTCNe0SBMhzI0vIpjd62",

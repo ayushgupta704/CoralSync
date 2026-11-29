@@ -176,7 +176,7 @@ function PageHeader() {
     >
       <div>
         <h1 className="text-2xl md:text-3xl font-medium tracking-tight">
-          Good afternoon, Hitakshi.
+          Good afternoon, Ayush.
         </h1>
         <p className="mt-1.5 text-sm text-white/55">
           coralSync handled <span className="text-white">31 cases</span> overnight.

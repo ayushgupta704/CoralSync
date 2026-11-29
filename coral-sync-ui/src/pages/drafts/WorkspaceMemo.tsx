@@ -838,7 +838,7 @@ function DemoBanner({
   if (!mode) return null;
   const isV3 = mode === "v3";
   const seededCustomer = isV3 ? "Vermillion Studios" : "Maya Patel Design";
-  const seededEmail = isV3 ? null : "hitakshi220@gmail.com";
+  const seededEmail = isV3 ? null : "reach2ayushgupta@gmail.com";
   const triggerWord = isV3 ? "Slack mention" : "demo email";
   const triggerOrigin = isV3
     ? "the coralSyncDemo workspace"

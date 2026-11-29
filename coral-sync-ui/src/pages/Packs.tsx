@@ -340,11 +340,11 @@ function RenewalsPack() {
         >
           Email{" "}
           <a
-            href="mailto:hello@coralsync.quest"
+            href="mailto:reach2ayushgupta@gmail.com"
             className="underline"
             style={{ color: "var(--color-ink-strong)" }}
           >
-            hello@coralsync.quest
+            reach2ayushgupta@gmail.com
           </a>{" "}
           with a description of your renewals workflow. We&apos;ll get back within
           a day.

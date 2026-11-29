@@ -127,7 +127,7 @@ class Case(BaseModel):
     # True when this case was opened via the demo-v2 guided flow and the
     # webhook grafted seeded Stripe/HubSpot IDs onto trigger_payload. The
     # UI reads this to show a small "demo" annotation above the brief
-    # explaining why the case references Maya Patel Design / hitakshi220
+    # explaining why the case references Maya Patel Design / reach2ayushgupta
     # even though the operator is logged in with their own email.
     # Kept for backwards-compat with older clients; new code reads
     # `demo_mode` which carries the specific demo flavour.

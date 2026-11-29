@@ -100,10 +100,10 @@ export default function Privacy() {
           Under GDPR, CCPA, and DPDPA you can access, correct, export, or delete
           your data at any time. Send the request to{" "}
           <a
-            href="mailto:hitakshi@ayush-gupta.com"
+            href="mailto:reach2ayushgupta@gmail.com"
             style={{ color: "oklch(0.62 0.15 150)", textDecoration: "underline" }}
           >
-            hitakshi@ayush-gupta.com
+            reach2ayushgupta@gmail.com
           </a>{" "}
           and we'll complete it within 30 days. No fees.
         </p>
@@ -130,10 +130,10 @@ export default function Privacy() {
         <p>
           Privacy questions:{" "}
           <a
-            href="mailto:hitakshi@ayush-gupta.com"
+            href="mailto:reach2ayushgupta@gmail.com"
             style={{ color: "oklch(0.62 0.15 150)", textDecoration: "underline" }}
           >
-            hitakshi@ayush-gupta.com
+            reach2ayushgupta@gmail.com
           </a>
           .
         </p>

@@ -16,30 +16,29 @@ const LINES: {
 }[] = [
   {
     label: "Product & design partners",
-    who: "Hitakshi",
-    detail: "Founder · product",
-    email: "hitakshi@ayush-gupta.com",
+    who: "Ayush",
+    detail: "Founder · engineering & product",
+    email: "reach2ayushgupta@gmail.com",
     blurb:
       "Replace humans in your dispute queue? Want early access? Product questions, design-partner intake. Reply within 24h.",
   },
   {
     label: "Sales, security & legal",
-    who: "Akash",
+    who: "Ayush",
     detail: "Founder · operations",
-    email: "akash@ayush-gupta.com",
+    email: "reach2ayushgupta@gmail.com",
     blurb:
       "Annual contracts, procurement docs, security questionnaires, DPA / SOC 2 packets, audit requests. Triaged within one business day.",
   },
 ];
 
 const SOCIALS: { label: string; href: string; handle: string }[] = [
-  { label: "X", href: "https://x.com/hitakshi_exe", handle: "@hitakshi_exe" },
   {
     label: "LinkedIn",
-    href: "https://www.linkedin.com/in/hitakshiaroraa/",
-    handle: "hitakshiaroraa",
+    href: "https://linkedin.com/in/ayush-gupta-85a7262bb",
+    handle: "ayush-gupta-85a7262bb",
   },
-  { label: "GitHub", href: "https://github.com/hitakshiA", handle: "hitakshiA" },
+  { label: "GitHub", href: "https://github.com/ayushgupta704", handle: "ayushgupta704" },
 ];
 
 export default function Contact() {
@@ -150,13 +149,13 @@ export default function Contact() {
             letterSpacing: "-0.015em",
           }}
         >
-          Hitakshi Arora · Ayush Gupta
+          Ayush Gupta
         </div>
         <div
           className="display-italic"
           style={{ fontSize: 18, color: "oklch(0.65 0.006 75)", marginTop: 2 }}
         >
-          Building coralSync out of Miny Labs.
+          Building coralSync.
         </div>
         <div className="mt-5 flex flex-wrap gap-x-6 gap-y-2">
           {SOCIALS.map((s) => (

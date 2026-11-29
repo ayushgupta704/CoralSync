@@ -137,10 +137,10 @@ export default function Terms() {
         <p>
           Legal questions:{" "}
           <a
-            href="mailto:akash@ayush-gupta.com"
+            href="mailto:reach2ayushgupta@gmail.com"
             style={{ color: "oklch(0.62 0.15 150)", textDecoration: "underline" }}
           >
-            akash@ayush-gupta.com
+            reach2ayushgupta@gmail.com
           </a>
           .
         </p>

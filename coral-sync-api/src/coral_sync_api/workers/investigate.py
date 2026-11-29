@@ -474,7 +474,7 @@ class InvestigateWorker:
         }.get(decision_action or "", f"Update on your case {short_id}")
         # Resolve customer email:
         # - If customer_ref looks like an email (e.g. from inbound_email surface
-        #   where Maya is `hitakshi220@gmail.com`), use it directly.
+        #   where Maya is `reach2ayushgupta@gmail.com`), use it directly.
         # - Otherwise fall back to a deliverable internal address until CRM
         #   resolution is wired (TODO).
         import re as _re

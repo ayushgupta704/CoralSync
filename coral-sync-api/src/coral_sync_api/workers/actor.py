@@ -309,7 +309,7 @@ class ActorWorker:
                 out["to"] = customer_ref
             # Demo banner: prepend a short explanation to body_text so
             # the user receiving the email understands the case mentions
-            # a seeded customer (Maya Patel / hitakshi220) even though
+            # a seeded customer (Maya Patel) even though
             # they're the demo runner.
             if trig.get("demo_v2") and out.get("body_text"):
                 banner = (
@@ -319,7 +319,7 @@ class ActorWorker:
                     "records to investigate against, your demo email was "
                     "matched to a seeded customer in our test environment - "
                     "that's why the case below references "
-                    "\"Maya Patel Design\" / hitakshi220@gmail.com. The "
+                    "\"Maya Patel Design\" / reach2ayushgupta@gmail.com. The "
                     "refund decision, the policy match, and the reasoning "
                     "are all genuine; just running against demo data.\n\n"
                     "-----\n\n"
@@ -335,7 +335,7 @@ class ActorWorker:
                         '<strong>Demo mode</strong> &mdash; This is a real '
                         'reply coralSync generated from a guided demo case in '
                         'your inbox. The case mentions "Maya Patel Design" '
-                        'and <code>hitakshi220@gmail.com</code> because we '
+                        'and <code>reach2ayushgupta@gmail.com</code> because we '
                         'matched your demo email to a seeded customer so '
                         'the agent had real billing records to investigate '
                         'against. The refund + reasoning are genuine.'

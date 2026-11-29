@@ -13,8 +13,7 @@ description = "coralSync investigation agent over the Coral SQL plane."
 requires-python = ">=3.12"
 license = { text = "Apache-2.0" }
 authors = [
-    { name = "Hitakshi Arora", email = "hitakshi@ayush-gupta.com" },
-    { name = "Ayush Gupta", email = "akash@ayush-gupta.com" },
+    { name = "Ayush Gupta", email = "reach2ayushgupta@gmail.com" },
 ]
 
 # Runtime dependencies. Keep this list tight.

@@ -235,10 +235,10 @@ export default function DPA() {
           A counter-signed DPA is available for enterprise procurement reviews.
           Email{" "}
           <a
-            href="mailto:akash@ayush-gupta.com"
+            href="mailto:reach2ayushgupta@gmail.com"
             style={{ color: "oklch(0.62 0.15 150)", textDecoration: "underline" }}
           >
-            akash@ayush-gupta.com
+            reach2ayushgupta@gmail.com
           </a>{" "}
           and we'll route a copy with your order form.
         </p>
