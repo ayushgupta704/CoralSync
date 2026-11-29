@@ -374,9 +374,6 @@ const WHITE_ICON_OVERRIDE: Record<string, true> = {
   notion: true,
 };
 
-/* ─── HLS video helper ────────────────────────────────────────────────────
-   Chrome/Firefox can't play m3u8 natively - load hls.js dynamically.
-   Safari has native HLS support, so we skip the polyfill there.
 function StackStrip() {
   // Duplicate the list so the marquee loop is seamless at translateX(-50%).
   // We use per-item padding (no gap on parent) so -50% lands EXACTLY at the
