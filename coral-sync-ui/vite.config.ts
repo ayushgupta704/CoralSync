@@ -15,7 +15,7 @@ export default defineConfig({
       "/api": {
         target: "http://localhost:8000",
         changeOrigin: true,
-        rewrite: (p) => p.replace(/^\/api/, ""),
+        // Do NOT rewrite the path — the FastAPI routers are mounted at /api/*
       },
     },
   },
