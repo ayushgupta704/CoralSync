@@ -199,4 +199,4 @@ Apache 2.0 - see [`LICENSE`](./LICENSE). The hosted version at [coralsync.quest]
 
 ---
 
-<sub>Built by <a href="https://ayush-gupta.com">ayush-gupta</a> · Made with 🪸 Coral</sub>
+<sub>Built by <a href="https://linkedin.com/in/ayush-gupta-85a7262bb">Ayush Gupta</a> · Made with 🪸 Coral</sub>

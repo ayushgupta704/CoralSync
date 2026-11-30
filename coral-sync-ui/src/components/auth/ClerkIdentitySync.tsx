@@ -6,7 +6,7 @@
  * `X-coralSync-Dev-Email` header (or `dev_email` query param for SSE) to
  * map the request to the actual signed-in member instead of "oldest
  * admin in org". Without this bridge, every API call resolves to the
- * seeded `you@ayush-gupta.com` regardless of who signed in.
+ * seeded `you@reach2ayushgupta.com` regardless of who signed in.
  *
  * Mount once near the root, inside ClerkProvider. Renders nothing.
  *

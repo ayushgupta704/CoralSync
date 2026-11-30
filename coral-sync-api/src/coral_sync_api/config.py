@@ -35,7 +35,7 @@ class Settings(BaseSettings):
 
     # ── Email ──
     resend_api_key: str | None = Field(None, alias="RESEND_API_KEY")
-    resend_from_address: str = Field("coralsync@ayush-gupta.com", alias="RESEND_FROM_ADDRESS")
+    resend_from_address: str = Field("reach2ayushgupta@gmail.com", alias="RESEND_FROM_ADDRESS")
 
     # ── Webhook secrets ──
     stripe_webhook_secret: str | None = Field(None, alias="STRIPE_WEBHOOK_SECRET")

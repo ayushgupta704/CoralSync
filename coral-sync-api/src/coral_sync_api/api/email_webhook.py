@@ -22,7 +22,7 @@ Inbound payload shape (Resend):
       "data": {
         "from": "jane@example.com",
         "from_name": "Jane Patel",
-        "to": ["coralsync@ayush-gupta.com"],
+        "to": ["reach2ayushgupta@gmail.com"],
         "subject": "Charged twice for ...",
         "text": "Hi, I was charged twice on May 22 ...",
         "html": "...",
