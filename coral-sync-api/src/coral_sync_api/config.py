@@ -47,7 +47,11 @@ class Settings(BaseSettings):
 
     @property
     def is_dev(self) -> bool:
-        return "dev-" in self.event_signing_key or "localhost" in self.database_url
+        return (
+            "dev-" in self.event_signing_key
+            or "localhost" in self.database_url
+            or not self.clerk_jwt_verification_key
+        )
 
 
 @lru_cache
