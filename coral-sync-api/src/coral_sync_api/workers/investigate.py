@@ -687,7 +687,7 @@ class InvestigateWorker:
         resend_from = (
             os.environ.get("CORALSYNC_EMAIL_FROM")
             or os.environ.get("RESEND_FROM_ADDRESS")
-            or "coralsync@ayush-gupta.com"
+            or "reach2ayushgupta@gmail.com"
         )
 
         # Decision summary used by email/hubspot/slack bodies when the

@@ -6,7 +6,7 @@ Used by:
                                    customer_email actions
 
 Why a dispatcher and not just calling Resend directly:
-  - One place owns the From/Reply-To choices ("coralsync@ayush-gupta.com"
+  - One place owns the From/Reply-To choices ("reach2ayushgupta@gmail.com"
     inbound vs. "coralsync@demo.coralsync.quest" outbound display address).
   - One place writes the `customer_email_sent` event so the timeline +
     audit log stay accurate regardless of which surface triggered it.
@@ -38,7 +38,7 @@ logger = logging.getLogger("services.email_dispatcher")
 # ──────────────────────────────────────────────────────────────────────
 # From / Reply-To choices.
 #
-# Inbound mailbox = "coralsync@ayush-gupta.com" (Resend inbound parsing).
+# Inbound mailbox = "reach2ayushgupta@gmail.com" (Resend inbound parsing).
 # Outbound display = "coralSync <coralsync@demo.coralsync.quest>" so the brand
 # domain is what the customer sees in their inbox. Reply-To still
 # points to the inbound mailbox so customer replies route back through
@@ -51,7 +51,7 @@ DEFAULT_FROM_DISPLAY = os.environ.get(
 )
 DEFAULT_REPLY_TO = os.environ.get(
     "CORALSYNC_EMAIL_REPLY_TO",
-    os.environ.get("RESEND_FROM_ADDRESS", "coralsync@ayush-gupta.com"),
+    os.environ.get("RESEND_FROM_ADDRESS", "reach2ayushgupta@gmail.com"),
 )
 
 

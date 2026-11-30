@@ -563,7 +563,7 @@ export default function Workspace() {
     Record<string, ApiActionRow[]>
   >({});
   const [error, setError] = useState<string | null>(null);
-  const meEmail = "you@ayush-gupta.com"; // TODO: from Clerk session
+  const meEmail = "reach2ayushgupta@gmail.com"; // TODO: from Clerk session
 
   // 1. Load the inbox.
   useEffect(() => {

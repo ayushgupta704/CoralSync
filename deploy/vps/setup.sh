@@ -1,5 +1,5 @@
 #!/usr/bin/env bash
-# Manthan - generic VPS bootstrap.
+# CoralSync - generic VPS bootstrap.
 #
 # Idempotent installer for a fresh Ubuntu 22.04 / 24.04 VPS (DigitalOcean,
 # Vultr, Linode, Hetzner, AWS Lightsail - anywhere that gives you an Ubuntu
@@ -7,21 +7,21 @@
 # placeholder .env, opens the firewall, and runs `docker compose up -d`.
 #
 # Manual usage:
-#   curl -fsSL https://raw.githubusercontent.com/akash-mondal/manthan/main/deploy/vps/setup.sh | bash
+#   curl -fsSL https://raw.githubusercontent.com/ayushgupta704/CoralSync/main/deploy/vps/setup.sh | bash
 #
 # After it finishes:
 #   ssh root@<your-vps-ip>
-#   nano /opt/manthan/.env                    # paste your GEMINI_API_KEY
-#   docker compose -f /opt/manthan/docker-compose.yml restart
+#   nano /opt/coralsync/.env                    # paste your keys
+#   docker compose -f /opt/coralsync/docker-compose.yml restart
 
 set -euo pipefail
 
-REPO_URL="${MANTHAN_REPO_URL:-https://github.com/akash-mondal/manthan.git}"
-INSTALL_DIR="${MANTHAN_INSTALL_DIR:-/opt/manthan}"
-BRANCH="${MANTHAN_BRANCH:-main}"
+REPO_URL="${CORALSYNC_REPO_URL:-https://github.com/ayushgupta704/CoralSync.git}"
+INSTALL_DIR="${CORALSYNC_INSTALL_DIR:-/opt/coralsync}"
+BRANCH="${CORALSYNC_BRANCH:-main}"
 
 echo "──────────────────────────────────────────────────────────────"
-echo "  Manthan · VPS bootstrap"
+echo "  CoralSync · VPS bootstrap"
 echo "    repo:    $REPO_URL"
 echo "    branch:  $BRANCH"
 echo "    install: $INSTALL_DIR"
@@ -75,7 +75,7 @@ PUBLIC_IP="$(curl -fsSL https://ifconfig.me 2>/dev/null || echo "<your-vps-ip>")
 
 echo
 echo "──────────────────────────────────────────────────────────────"
-echo "  ✓ Manthan is up at http://${PUBLIC_IP}:8000/"
+echo "  ✓ CoralSync is up at http://${PUBLIC_IP}:8000/"
 echo
 echo "  Next steps:"
 echo "    1. ssh root@${PUBLIC_IP}"
