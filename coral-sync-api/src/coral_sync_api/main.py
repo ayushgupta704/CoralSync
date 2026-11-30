@@ -59,6 +59,7 @@ settings = get_settings()
 app.add_middleware(
     CORSMiddleware,
     allow_origins=[settings.web_app_origin],
+    allow_origin_regex=r"https://.*\.vercel\.app",
     allow_credentials=True,
     allow_methods=["*"],
     allow_headers=["*"],
